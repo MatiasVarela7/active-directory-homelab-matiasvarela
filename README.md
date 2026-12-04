@@ -5,11 +5,15 @@ This repository documents my hands-on practice with Windows Server Active Direct
 
 Created domain user accounts and security groups.
 
-![Users and Groups](screenshots/01-users-and-groups.png) 
+![Users and groups 1](screenshots/users%20and%20groups%201.png) ![Users and groups 2](screenshots/users%20and%20groups%202.png) ![Users and groups 3](screenshots/users%20and%20groups%203.png)
 
 
 ## 02. Group Policy Configuration
 
 Configured a GPO to restrict access to Control Panel.
 
-![GPO Configuration](screenshots/04-gpo-control-panel.png)
+![Denying access to control panel](screenshots/denying%20access%20to%20control%20panel.png)
+
+User can't enter to control panel.
+
+![User trying to enter to control panel](screenshots/User%20trying%20to%20enter%20to%20control%20panel.png)
