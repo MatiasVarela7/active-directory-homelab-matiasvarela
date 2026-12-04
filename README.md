@@ -14,6 +14,8 @@ Configured a GPO to restrict access to Control Panel.
 
 ![Denying access to control panel](screenshots/denying%20access%20to%20control%20panel.png)
 
-User can't enter to control panel.
+User can't enter shared network path.
 
 ![User trying to enter to control panel](screenshots/User%20trying%20to%20enter%20to%20control%20panel.png)
+
+
