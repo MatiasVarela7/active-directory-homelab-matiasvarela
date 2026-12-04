@@ -14,7 +14,11 @@ Configured a GPO to restrict access to Control Panel.
 
 ![Denying access to control panel](screenshots/denying%20access%20to%20control%20panel.png)
 
-User can't enter shared network path.
+Created a shared network drive.
+
+![Created network drive](screenshots/shared%20network.png)
+
+User from another group can't enter shared network drive.
 
 ![User trying to enter to control panel](screenshots/recursos%20shared.png)
 
