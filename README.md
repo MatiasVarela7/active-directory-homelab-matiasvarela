@@ -3,7 +3,7 @@ This repository documents my hands-on practice with Windows Server 2022 Active D
 
 ## 01. User and Group Management
 
-Created domain user accounts and security groups.
+Created OUs of 3 simulated departments, 6 domain user accounts and 3 security groups.
 
 ![Users and groups 1](screenshots/users%20and%20groups%201.png) ![Users and groups 2](screenshots/users%20and%20groups%202.png) ![Users and groups 3](screenshots/users%20and%20groups%203.png)
 
