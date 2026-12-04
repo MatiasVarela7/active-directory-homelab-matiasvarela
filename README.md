@@ -1,5 +1,5 @@
 # active-directory-matiasvarela
-This repository documents my hands-on practice with Windows Server Active Directory, including user and group management, Organizational Units, permissions, and Group Policy configuration.
+This repository documents my hands-on practice with Windows Server 2022 Active Directory, including user and group management, Organizational Units, permissions, and Group Policy configuration.
 
 ## 01. User and Group Management
 
